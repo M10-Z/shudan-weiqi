@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.local
+.env*
+*.log
+.DS_Store
+.qa/
+.qa-*/
